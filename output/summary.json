@@ -1,0 +1,10 @@
+{
+  "sleep_detected": true,
+  "time_in_bed_min": 20.0,
+  "sleep_onset_latency_min": 3.0,
+  "total_sleep_time_min": 9.0,
+  "wake_after_sleep_onset_min": 8.0,
+  "awakenings": 1,
+  "sleep_efficiency_pct": 45.0,
+  "movement_events_per_hour": 7.06
+}
